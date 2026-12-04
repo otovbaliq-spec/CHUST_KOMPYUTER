@@ -1,0 +1,10 @@
+services:
+  pc-userbot:
+    build: .
+    container_name: pc-userbot
+    env_file: .env
+    environment:
+      DATA_DIR: /srv/data
+    volumes:
+      - ./data:/srv/data
+    restart: unless-stopped
